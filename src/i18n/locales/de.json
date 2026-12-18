@@ -280,5 +280,10 @@
         "details": "Projektdetails",
         "details_placeholder": "Erzählen Sie uns von Ihren Zielen...",
         "submit": "Anfrage senden"
+    },
+    "coming_soon": {
+        "label": "Demnächst",
+        "line": "Wir bauen unsere neue Website.",
+        "contact": "Schreiben Sie uns an"
     }
 }

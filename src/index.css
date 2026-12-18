@@ -151,3 +151,35 @@
   mix-blend-mode: overlay;
   opacity: 0.03;
 }
+/* Coming soon (prosinac 2026.): mreža i sjaj kao na og-image.png */
+.coming-soon-grid {
+  background-image:
+    linear-gradient(to right, rgba(201, 168, 76, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(201, 168, 76, 0.09) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-position: center center;
+  mask-image: radial-gradient(ellipse at center, #000 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 0%, transparent 70%);
+}
+
+.coming-soon-glow {
+  background: radial-gradient(ellipse 45% 35% at center, rgba(201, 168, 76, 0.16), transparent 70%);
+}
+
+.coming-soon ::selection {
+  background: #C9A84C;
+  color: #0D0D12;
+}
+
+@keyframes comingSoonPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.coming-soon-dot {
+  animation: comingSoonPulse 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coming-soon-dot { animation: none; }
+}
