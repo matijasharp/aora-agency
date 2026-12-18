@@ -281,5 +281,10 @@
         "details": "Project Details",
         "details_placeholder": "Tell us about your goals...",
         "submit": "Send Request"
+    },
+    "coming_soon": {
+        "label": "Coming soon",
+        "line": "We're building our new website.",
+        "contact": "Write to us at"
     }
 }

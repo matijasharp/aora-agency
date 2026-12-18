@@ -281,5 +281,10 @@
         "details": "Detalji projekta",
         "details_placeholder": "Recite nam više o svojim ciljevima...",
         "submit": "Pošaljite upit"
+    },
+    "coming_soon": {
+        "label": "Uskoro",
+        "line": "Gradimo novu stranicu.",
+        "contact": "Pišite nam na"
     }
 }
